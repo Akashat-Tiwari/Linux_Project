@@ -1,0 +1,19 @@
+ 
+[0;31m=============================[0m
+[0;32m     Log Analyzer Report     [0m
+[0;31m=============================[0m
+ 
+[1;33mTotal log entries : 11[0m
+ 
+[0;32mINFO : 4[0m
+[0;31mERRORS : 4[0m
+[1;33mWARNINGS : 2[0m
+ 
+Error Details : 
+      1 ERROR DataBase connection failed 
+      1 ERROR DataBase connection lost
+      2 ERROR timeout occured
+ 
+Warning Details : 
+      1 WARNING CPU usage high
+      1 WARNING disk space low 

@@ -1,0 +1,20 @@
+INFO server started 
+INFO user login successful
+ERROR DataBase connection failed 
+WARNING disk space low 
+INFO user logout
+ERROR timeout occured
+ERROR DataBase connection lost
+WARNING CPU usage high
+INFO backup successful
+ERROR timeout occured
+INFO server started
+INFO user login successful
+ERROR DataBase connection failed
+WARNING disk space low
+INFO user logout
+ERROR timeout occured
+ERROR DataBase connection lost
+WARNING CPU usage high
+INFO backup successful
+ERROR timeout occured
